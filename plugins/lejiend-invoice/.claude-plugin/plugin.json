@@ -1,0 +1,5 @@
+{
+  "name": "lejiend-invoice",
+  "description": "Issues Lejiend B2C invoices (PDF, Drive, register, Outlook email, WhatsApp) and confirms payments",
+  "version": "1.0.0"
+}

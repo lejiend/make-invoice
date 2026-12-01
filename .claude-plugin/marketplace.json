@@ -1,0 +1,11 @@
+{
+  "name": "make-invoice",
+  "owner": { "name": "Lejiend" },
+  "plugins": [
+    {
+      "name": "lejiend-invoice",
+      "source": "./plugins/lejiend-invoice",
+      "description": "Issues Lejiend B2C invoices (PDF, Drive, register, Outlook email, WhatsApp) and confirms payments"
+    }
+  ]
+}
